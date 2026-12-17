@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleName</key><string>Запись встреч</string>
+  <key>CFBundleDisplayName</key><string>Запись встреч</string>
+  <key>CFBundleIdentifier</key><string>me.likhachev.zapis-vstrech</string>
+  <key>CFBundleExecutable</key><string>ZapisVstrech</string>
+  <key>CFBundleIconFile</key><string>AppIcon</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>1.1</string>
+  <key>CFBundleVersion</key><string>2</string>
+  <key>CFBundleDevelopmentRegion</key><string>ru</string>
+  <key>LSMinimumSystemVersion</key><string>14.4</string>
+  <key>LSApplicationCategoryType</key><string>public.app-category.productivity</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>NSPrincipalClass</key><string>NSApplication</string>
+  <key>NSHumanReadableCopyright</key><string>Записывает звонок и отдаёт текст, где видно, кто говорит. likhachev.me</string>
+  <key>NSMicrophoneUsageDescription</key><string>Чтобы записать ваш голос на встрече.</string>
+  <key>NSAudioCaptureUsageDescription</key><string>Чтобы записать голоса собеседников - звук, который идёт в наушники.</string>
+</dict>
+</plist>
